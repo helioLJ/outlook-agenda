@@ -1,0 +1,17 @@
+[project]
+name = "outlook-agenda"
+version = "0.1.0"
+description = "A small Microsoft Graph CLI for Outlook calendars."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "msal>=1.35.1",
+    "requests>=2.32.5",
+    "rich>=14.3.3",
+]
+
+[project.scripts]
+agenda = "outlook_agenda.cli:main"
+
+[tool.uv]
+package = true
